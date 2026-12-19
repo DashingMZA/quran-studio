@@ -96,8 +96,8 @@ The app is built with modern web technologies (React, Vite, TypeScript, Tailwind
 
 ## Requirements
 
-- [Node.js 24+](https://nodejs.org/) (see `engines` in `package.json`)
-- [pnpm 12.9.1](https://pnpm.io/) — installed automatically via `packageManager` + Corepack
+- [Node.js 26+](https://nodejs.org/) (see `engines` in `package.json`)
+- [pnpm 12.29.0](https://pnpm.io/) — installed automatically via `packageManager` + Corepack
 - A [Pixabay API key](https://pixabay.com/api/docs/) (for the Image/Video background tabs)
 - A browser with WebCodecs support for MP4 export
 

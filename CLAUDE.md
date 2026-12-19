@@ -15,7 +15,7 @@ Read all three before acting.
 4. Locate the implementation, configs, and any tests touching the task
    area (see directory map in `MEMORY.md` §3).
 5. Confirm the package manager state: `pnpm --version` should be 12.9.1,
-   `node --version` ≥ 24, `pnpm-lock.yaml` present and in sync
+   `node --version` ≥ 26, `pnpm-lock.yaml` present and in sync
    (`pnpm install --frozen-lockfile` must succeed in CI).
 
 ## B. Project knowledge
@@ -23,7 +23,7 @@ Read all three before acting.
 - **What it is:** client-side Quran recitation video studio. React 19 +
   Vite + TS (strict) + Tailwind 3 + Tauri 2 desktop shell. No backend, no
   DB, no auth.
-- **Verified versions:** pnpm 12.9.1 · node ≥ 24 · react 19.3.1 ·
+- **Verified versions:** pnpm 12.29.0 · node ≥ 26 · react 19.3.1 ·
   vite 8.3.4 · typescript 6.0.3 · tailwindcss 3.4.x · tauri apps/api 2.12.x ·
   mediabunny 1.61.6 · lucide-react 1.58.0 (no brand icons) · vitest 5.
   Don't assume other versions; check `package.json` when in doubt.

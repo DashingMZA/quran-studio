@@ -7,9 +7,9 @@ Ye folder Tauri ke external binaries (sidecars) ke liye hai.
 Manually download karne ki zaroorat nahi. Neeche wali command chalao:
 
 ```bash
-npm run prepare:ffmpeg
+pnpm prepare:ffmpeg
 # ya
-npm run fetch:ffmpeg
+pnpm fetch:ffmpeg
 ```
 
 Ye script (`scripts/fetch-ffmpeg.mjs`) current platform ke liye **static** ffmpeg + ffprobe download kar legi  
@@ -20,8 +20,8 @@ Phir `prepare-ffmpeg.mjs` unhe Tauri ke required naam (target-triple suffix) mei
 ### App commands (auto prepare)
 
 ```bash
-npm run app:dev     # automatically prepare:ffmpeg karke tauri dev chalata hai
-npm run app:build   # automatically prepare:ffmpeg karke tauri build
+pnpm app:dev     # automatically prepare:ffmpeg karke tauri dev chalata hai
+pnpm app:build   # automatically prepare:ffmpeg karke tauri build
 ```
 
 ## Manual Placement (agar auto nahi chahiye)
